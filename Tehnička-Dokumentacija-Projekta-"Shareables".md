@@ -1,5 +1,3 @@
-# Tehnička Dokumentacija Projekta "Shareables"
-
 "Shareables" je aplikacija za upravljanje dokumentima i direktorijumima, sa naglaskom na granularnu kontrolu dozvola i mogućnost deljenja sadržaja putem linkova. Korisnici mogu kreirati, ažurirati, brisati radne prostore, direktorijume i dokumente, kao i upravljati dozvolama drugih korisnika nad ovim resursima. Sistem takođe omogućava kreiranje deljivih linkova za dokumente koje korisnici poseduju, omogućavajući pregled dokumenta čak i za neautorizovane korisnike.
 
 ## **Napomene**
