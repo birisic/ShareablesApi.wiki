@@ -45,3 +45,7 @@ Korisnici mogu dodavati slike uz sadržaj dokumenata, a one se prikazuju zajedno
 
 ## Upravljanje Greškama
 Aplikacija "Shareables" poseduje globalni middleware za rukovanje greškama koji omogućava hvatanje izuzetaka bilo gde unutar aplikacije. Ovaj middleware centralizuje obradu grešaka i obezbeđuje da korisnici dobiju konzistentne odgovore na greške, bez obzira na to odakle je izuzetak potekao. Kada dođe do greške, middleware hvata izuzetak, loguje ga u sistem za praćenje grešaka, i vraća odgovarajući HTTP status kod i poruku.
+
+## Dizajn Baze Podataka
+
+![asp-baza](https://github.com/user-attachments/assets/c2c00a4a-a094-4f49-bba0-75f0cc919692)
