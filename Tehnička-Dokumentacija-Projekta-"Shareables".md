@@ -35,7 +35,7 @@ Vlasnici radnih prostora mogu dodeljivati ili oduzimati dozvole drugim korisnici
 ![image](https://github.com/user-attachments/assets/4e27634f-b4fe-4848-8385-72134e09910d)
 
 5. Rad sa Medijima
-Korisnici mogu dodavati slike ili druge medije radnim prostorima, a mediji se prikazuju zajedno sa dokumentima kada se oni preuzimaju ili pregledaju putem linkova.
+Korisnici mogu dodavati slike uz sadržaj dokumenata, a one se prikazuju zajedno sa dokumentima kada se oni dohvataju.
 
 Test Slučajevi
 1. Registracija Korisnika
