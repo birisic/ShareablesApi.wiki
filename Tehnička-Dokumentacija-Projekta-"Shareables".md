@@ -28,7 +28,11 @@ Korisnici koji poseduju radne prostore koji su tipa "Document" mogu generisati p
 * Pregled putem linkova: Svako ko poseduje link može otvoriti dokument u roku važenja linka.
 
 4. Upravljanje Korisničkim Dozvolama
-Vlasnici radnih prostora mogu dodeljivati ili oduzimati dozvole drugim korisnicima. Ako korisnik ima odgovarajuću dozvolu (npr. UserWorkspaceUseCaseModification), može upravljati dozvolama na radnim prostorima kojima upravlja. Prilikom dodele dozvola, vodi se računa o naslednim pravilima — ne može se dodeliti dozvola u potrebi ako ona nije prisutna na nadređenom radnom prostoru.
+Vlasnici radnih prostora mogu dodeljivati ili oduzimati dozvole drugim korisnicima. Ako korisnik ima UserWorkspaceUseCaseModification UseCase na nekom radnom prostoru, onda on može upravljati dozvolama drugih korisnika na tom radnom prostoru. Prilikom dodele ili oduzimanja dozvola, neophodno je da se vodi računa o naslednim pravilima:
+
+![image](https://github.com/user-attachments/assets/045d465b-3ed2-427a-bac5-671a3ccee648)
+
+![image](https://github.com/user-attachments/assets/4e27634f-b4fe-4848-8385-72134e09910d)
 
 5. Rad sa Medijima
 Korisnici mogu dodavati slike ili druge medije radnim prostorima, a mediji se prikazuju zajedno sa dokumentima kada se oni preuzimaju ili pregledaju putem linkova.
